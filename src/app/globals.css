@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f7f7f5;
+  --bg-soft: #ffffff;
+  --fg: #161616;
+  --muted: #6b6b6b;
+  --panel: rgba(255, 255, 255, 0.92);
+  --panel-strong: rgba(255, 255, 255, 1);
+  --panel-ink: rgba(20, 20, 20, 0.08);
+  --accent: #111111;
+  --accent-soft: rgba(17, 17, 17, 0.06);
+  --shadow: none;
+}
+
+/* Dark overrides when [data-theme="dark"] is set on <html> */
+html[data-theme="dark"] {
+  --bg: #0f0f0f;
+  --bg-soft: #181818;
+  --fg: #f4f4f2;
+  --muted: #b7b7b7;
+  --panel: rgba(24, 24, 24, 0.96);
+  --panel-strong: rgba(28, 28, 28, 1);
+  --panel-ink: rgba(255, 255, 255, 0.08);
+  --accent: #f4f4f2;
+  --accent-soft: rgba(244, 244, 242, 0.08);
+  --shadow: none;
+}
+
+/* Layout and radius tokens */
+:root {
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --site-max-width: 1100px;
+}
+
+.site-container {
+  max-width: var(--site-max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  width: 100%;
+}
+
+.card-radius { border-radius: var(--radius-md); }
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: linear-gradient(180deg, var(--bg), var(--bg-soft));
+}
+
+/* Improve font rendering on macOS and other platforms */
+html, body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body), system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  color: var(--fg);
+}
+
+/* Minimalist entrance animation utilities */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 360ms cubic-bezier(.2,.9,.2,1) forwards;
+}
+
+/* Respect the user's reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+.animation-delay-100 { animation-delay: 100ms; }
+.animation-delay-200 { animation-delay: 200ms; }
+.animation-delay-300 { animation-delay: 300ms; }
+
+/* Subtle utility for simplified minimalist panels */
+.panel-min {
+  background: var(--panel);
+  border: 1px solid var(--panel-ink);
+  color: var(--fg);
+  box-shadow: var(--shadow);
+}
+
+.editorial-shell {
+  background: var(--panel);
+  border: 1px solid var(--panel-ink);
+  box-shadow: var(--shadow);
+}
+
+.editorial-card {
+  background: var(--panel);
+  border: 1px solid var(--panel-ink);
+  box-shadow: var(--shadow);
+}
+
+.editorial-label {
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-size: 0.68rem;
+  color: var(--muted);
+}
+
+.editorial-title {
+  font-family: var(--font-body), system-ui, sans-serif;
+  letter-spacing: -0.04em;
+  font-weight: 600;
+}
+
+.editorial-input {
+  border: 1px solid var(--panel-ink);
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: none;
+}
+
+.editorial-input:focus {
+  border-color: color-mix(in srgb, var(--accent) 20%, transparent);
+  outline: none;
+}

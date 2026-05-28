@@ -1,0 +1,39 @@
+{
+  "name": "internship-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test:selenium": "node --test tests/selenium/**/*.test.mjs",
+    "test:selenium:headed": "SELENIUM_HEADLESS=false node --test tests/selenium/**/*.test.mjs",
+    "test:e2e": "start-server-and-test dev http://localhost:3000 test:selenium",
+    "test:playwright": "playwright test tests/playwright",
+    "test:playwright:headed": "playwright test tests/playwright --headed",
+    "test:playwright:e2e": "start-server-and-test dev http://localhost:3000 test:playwright",
+    "test:pytest": "/usr/bin/python3 -m pytest -q tests/pytest",
+    "test:pytest:smoke": "/usr/bin/python3 -m pytest -q -m smoke tests/pytest",
+    "test:pytest:e2e": "start-server-and-test dev http://localhost:3000 test:pytest",
+    "test:pytest:smoke:e2e": "start-server-and-test dev http://localhost:3000 test:pytest:smoke"
+  },
+  "dependencies": {
+    "next": "16.2.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.6",
+    "selenium-webdriver": "^4.44.0",
+    "start-server-and-test": "^3.0.5",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

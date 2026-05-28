@@ -1,0 +1,61 @@
+{
+  "users": [
+    {
+      "id": "user_demo",
+      "name": "CareerSync User",
+      "email": "demo@tracker.app",
+      "passwordHash": "2fab91e9d36f2a2f8ed0494a1a8a1d6d:fa68f234c59302c499052f6518b5256cc017c7d295f3492bd34ef06de3467df993ca9bf42faa2c8d86fdc2a3e760e42408544a1b8290a32d2ca8ecd752544d39"
+    },
+    {
+      "id": "ec771146-a3c7-4bb7-9bb8-f116da145562",
+      "name": "Via",
+      "email": "tvp3737@gmail.com",
+      "passwordHash": "01447c5ae39a62f1b379609f48c39888:ec26fc757594f53a2827362abfbaeceabb921aa737a00a01886b074d753fa8a7011da121ee51b6dfba4cca21d9c5215d9f45d91a05e743932cd2338241de6995"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "cf205b4954d443e3608835b67c82ca75ff2c352022cd0cdd8aef83e12c6c9bc4",
+      "userId": "user_demo",
+      "expiresAt": "2026-06-27T18:14:28.793Z"
+    }
+  ],
+  "internships": [
+    {
+      "id": "f2d99b8e-cbbc-413d-b4d4-eedd53875ee6",
+      "userId": "ec771146-a3c7-4bb7-9bb8-f116da145562",
+      "company": "Amazon",
+      "role": "Software",
+      "status": "Applied",
+      "notes": "",
+      "reminderDate": "2004-03-12",
+      "appliedDate": "2026-05-28",
+      "createdAt": "2026-05-28T16:43:59.228Z",
+      "updatedAt": "2026-05-28T16:43:59.228Z"
+    },
+    {
+      "id": "f8dc2f25-2bf8-4044-97d7-757333d1cd4c",
+      "userId": "ec771146-a3c7-4bb7-9bb8-f116da145562",
+      "company": "OpenAI",
+      "role": "AI/ML Intern",
+      "status": "Rejected",
+      "notes": "hi",
+      "reminderDate": "2026-05-12",
+      "appliedDate": "2026-05-28",
+      "createdAt": "2026-05-28T16:24:22.244Z",
+      "updatedAt": "2026-05-28T16:34:08.601Z"
+    },
+    {
+      "id": "d6ebc0af-0f49-4516-b10d-d634b97b71d7",
+      "userId": "user_demo",
+      "company": "Selenium Co 1779979830411",
+      "role": "QA Intern 1779979830411",
+      "status": "Applied",
+      "notes": "Created by Selenium automation test.",
+      "reminderDate": null,
+      "appliedDate": "2026-05-28",
+      "createdAt": "2026-05-28T14:50:31.064Z",
+      "updatedAt": "2026-05-28T14:50:31.064Z"
+    }
+  ]
+}
