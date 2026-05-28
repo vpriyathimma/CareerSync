@@ -1,4 +1,4 @@
-# Internship Tracker
+# CareerSync
 
 Internship tracking app with:
 
@@ -63,7 +63,7 @@ npm run test:playwright:headed
 npm run test:playwright:e2e
 ```
 
-## Pytest automation (resume-ready)
+## Pytest automation 
 
 Python pytest coverage includes:
 
